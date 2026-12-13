@@ -1,0 +1,10 @@
+[project]
+name = "aerotwin"
+version = "1.0.0"
+description = "Physics-Informed Neural Networks (PINNs) Digital Twin for 3D Turbine Blade Thermal Stress & Inverse Discovery"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["backend"]
+addopts = "-v"
