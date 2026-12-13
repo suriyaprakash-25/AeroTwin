@@ -24,7 +24,7 @@ frontend/node_modules/
 frontend/dist/
 
 # Environment & OS
-.env
-.env.*
 !.env.example
 .DS_Store
+config.bat
+node_modules

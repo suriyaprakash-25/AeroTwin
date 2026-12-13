@@ -19,6 +19,8 @@ from aerotwin.core.config import ConfigManager
 from aerotwin.core.exceptions import AeroTwinError, ProblemDetail
 
 
+import utils.transport
+import utils.session
 def create_app(config_mgr: Optional[ConfigManager] = None) -> FastAPI:
     """Create and wire the FastAPI AeroTwin application."""
     cfg = config_mgr or ConfigManager.get_instance()
